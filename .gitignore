@@ -1,0 +1,4 @@
+.qodo/
+rss-aggregator.exe
+.env
+go.sum
